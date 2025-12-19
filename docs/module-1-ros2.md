@@ -2,7 +2,7 @@
 sidebar_position: 2
 ---
 
-# Module 1: The Robotic Nervous System (ROS 2)
+# Chapter 1: The Robotic Nervous System (ROS 2)
 
 ## Understanding ROS 2: The Middleware for Modern Robotics
 

@@ -1,0 +1,13 @@
+.features {
+  padding: 4rem 0;
+}
+
+.featureItem {
+  text-align: center;
+}
+
+.featureSvg {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 1rem;
+}

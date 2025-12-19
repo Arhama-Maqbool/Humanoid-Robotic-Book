@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-# Module 2: The Digital Twin (Gazebo & Unity)
+# Chapter 2: The Digital Twin (Gazebo & Unity)
 
 ## Digital Twins in Robotics: Bridging Physical and Virtual Worlds
 
